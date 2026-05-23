@@ -36,7 +36,8 @@
     "@prisma/adapter-pg": "npm:@prisma/adapter-pg@^7.8.0",
     "pg": "npm:pg@^8.13.1",
     "@prisma/config": "npm:@prisma/config@^7.8.0",
-    "dotenv": "npm:dotenv@^16.4.5"
+    "dotenv": "npm:dotenv@^16.4.5",
+    "blockly": "npm:blockly@^11.1.1"
   },
   "compilerOptions": {
     "lib": [
